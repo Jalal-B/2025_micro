@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="1f207781-e3ec-438b-9038-f1c655bb434f" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/config-server/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/config-server/src/main/java/ma/emsi/bichroujalaleddine/ConfigServer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/config-server/src/main/resources/application.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/eureka-server/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/eureka-server/src/main/java/ma/emsi/bichroujalaleddine/EurekaServer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/eureka-server/src/main/resources/application.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/gateway-server/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/gateway-server/src/main/java/ma/emsi/bichroujalaleddine/GatewayServer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/gateway-server/src/main/resources/application.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/product-service/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/product-service/src/main/java/ma/emsi/bichroujalaleddine/ProductService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/product-service/src/main/resources/application.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/user-service/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/user-service/src/main/java/ma/emsi/bichroujalaleddine/MyApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/user-service/src/main/java/ma/emsi/bichroujalaleddine/UserService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/user-service/src/main/java/ma/emsi/bichroujalaleddine/config/swagger/SwaggerConf.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/user-service/src/main/java/ma/emsi/bichroujalaleddine/controllers/UserController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/user-service/src/main/java/ma/emsi/bichroujalaleddine/dtos/UserDto.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/user-service/src/main/java/ma/emsi/bichroujalaleddine/entities/CollaboratorUser.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/user-service/src/main/java/ma/emsi/bichroujalaleddine/entities/UserEntity.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/user-service/src/main/java/ma/emsi/bichroujalaleddine/entities/UserId.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/user-service/src/main/java/ma/emsi/bichroujalaleddine/entities/WebUser.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/user-service/src/main/java/ma/emsi/bichroujalaleddine/mappers/UserMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/user-service/src/main/java/ma/emsi/bichroujalaleddine/repositories/UserRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/user-service/src/main/java/ma/emsi/bichroujalaleddine/services/IUserService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/user-service/src/main/java/ma/emsi/bichroujalaleddine/services/UserServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/user-service/src/main/resources/application.yml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="KubernetesApiPersistence">{}</component>
+  <component name="KubernetesApiProvider">{
+  &quot;isMigrated&quot;: true
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2
+}</component>
+  <component name="ProjectId" id="35C2c0mVkRNOXbMwzg4grcGA0FL" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.1-config-server-8888.executor&quot;: &quot;Run&quot;,
+    &quot;Application.eureka-server-8761.executor&quot;: &quot;Run&quot;,
+    &quot;Application.gateway-server-7777.executor&quot;: &quot;Run&quot;,
+    &quot;Application.user-service-8081.executor&quot;: &quot;Run&quot;,
+    &quot;Application.user-service-8082.executor&quot;: &quot;Run&quot;,
+    &quot;Application.user-service-swagger-8083.executor&quot;: &quot;Run&quot;,
+    &quot;Maven. [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.user-service [clean].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.user-service [install].executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;Spring Boot.ConfigServer.executor&quot;: &quot;Run&quot;,
+    &quot;dart.analysis.tool.window.visible&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/bichr/IdeaProjects/2025_bichroujalaleddine&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;configurable.group.build&quot;,
+    &quot;show.migrate.to.gradle.popup&quot;: &quot;false&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\bichr\IdeaProjects\2025_bichroujalaleddine\product-service\src" />
+      <recent name="C:\Users\bichr\IdeaProjects\2025_bichroujalaleddine\gateway-server\src" />
+      <recent name="C:\Users\bichr\IdeaProjects\2025_bichroujalaleddine" />
+      <recent name="C:\Users\bichr\IdeaProjects\2025_bichroujalaleddine\eureka-server\src" />
+      <recent name="C:\Users\bichr\IdeaProjects\2025_bichroujalaleddine\user-service\src\main\java\ma\emsi\bichroujalaleddine" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="ma.emsi.bichroujalaleddine" />
+    </key>
+  </component>
+  <component name="RunDashboard">
+    <option name="configurationTypes">
+      <set>
+        <option value="Application" />
+      </set>
+    </option>
+    <option name="configurationStatuses">
+      <map>
+        <entry key="Application">
+          <value>
+            <map>
+              <entry key="1-config-server-8888" value="STOPPED" />
+              <entry key="eureka-server-8761" value="STOPPED" />
+              <entry key="gateway-server-7777" value="STOPPED" />
+              <entry key="user-service-8081" value="STOPPED" />
+              <entry key="user-service-8082" value="STOPPED" />
+              <entry key="user-service-swagger-8083" value="STOPPED" />
+            </map>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="RunManager" selected="Application.1-config-server-8888">
+    <configuration name="1-config-server-8888" type="Application" factoryName="Application">
+      <option name="MAIN_CLASS_NAME" value="ma.emsi.bichroujalaleddine.ConfigServer" />
+      <module name="config-server" />
+      <option name="VM_PARAMETERS" value="-Dsever.port=8888" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="eureka-server-8761" type="Application" factoryName="Application">
+      <option name="MAIN_CLASS_NAME" value="ma.emsi.bichroujalaleddine.EurekaServer" />
+      <module name="eureka-server" />
+      <option name="VM_PARAMETERS" value="-Dserver.port=8761" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="gateway-server-7777" type="Application" factoryName="Application">
+      <option name="MAIN_CLASS_NAME" value="ma.emsi.bichroujalaleddine.GatewayServer" />
+      <module name="gateway-server" />
+      <option name="VM_PARAMETERS" value="-Dserver.port=7777" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="user-service-8081" type="Application" factoryName="Application">
+      <option name="MAIN_CLASS_NAME" value="ma.emsi.bichroujalaleddine.UserService" />
+      <module name="user-service" />
+      <option name="VM_PARAMETERS" value="-Dserver.port=8081" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="user-service-8082" type="Application" factoryName="Application">
+      <option name="MAIN_CLASS_NAME" value="ma.emsi.bichroujalaleddine.UserService" />
+      <module name="user-service" />
+      <option name="VM_PARAMETERS" value="-Dserver.port=8082" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="user-service-swagger-8083" type="Application" factoryName="Application">
+      <option name="MAIN_CLASS_NAME" value="ma.emsi.bichroujalaleddine.MyApplication" />
+      <module name="user-service" />
+      <option name="VM_PARAMETERS" value="-Dserver.port=8083" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-bf35d07a577b-intellij.indexing.shared.core-IU-252.28238.7" />
+        <option value="bundled-js-predefined-d6986cc7102b-a71380e98a7c-JavaScript-IU-252.28238.7" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="1f207781-e3ec-438b-9038-f1c655bb434f" name="Changes" comment="" />
+      <created>1762599811849</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1762599811849</updated>
+      <workItem from="1762599812723" duration="1922000" />
+      <workItem from="1762719042297" duration="54000" />
+      <workItem from="1763201547286" duration="5095000" />
+      <workItem from="1763767293706" duration="3856000" />
+      <workItem from="1763808415536" duration="2178000" />
+      <workItem from="1763938174241" duration="55000" />
+      <workItem from="1764411357468" duration="2089000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
