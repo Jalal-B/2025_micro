@@ -9,6 +9,6 @@ spring:
       server:
         git:
           uri: https://jalal-b-admin@bitbucket.org/jalal-b/config-server.git
-          default-label: master
+          default-label: Master
           clone-on-start: true
 

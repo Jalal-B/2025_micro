@@ -29,7 +29,8 @@ public class UserController {
     }
     @GetMapping
     public List<UserDto> selectUsers() {
-
+        System.out.println("=== GET /users appelé ===");
+        log.info("Récupération de tous les utilisateurs");
         return userService.selectUsers();
     }
 
