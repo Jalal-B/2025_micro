@@ -19,4 +19,6 @@ public class UserEntity {
     @Column(name = "C_NAME")
     private String name;
 
+    /*@Column(name = "C_EMAIL")5
+    private String email;*/
 }

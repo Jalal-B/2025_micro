@@ -12,26 +12,38 @@ import java.util.List;
 public class UserController {
 
     private final IUserService userService;
+
     public UserController(IUserService userService) {
         this.userService = userService;
     }
+
     @PostMapping
     public UserDto addUser(@RequestBody UserDto userDto) {
+        log.info("=== POST /users appelé ===");
         return userService.addUser(userDto);
     }
+
     @PutMapping
     public UserDto updateUser(@RequestBody UserDto userDto) {
+        log.info("=== PUT /users appelé ===");
         return userService.updateUser(userDto);
     }
+
     @DeleteMapping("/{id}")
     public void deleteUser(@PathVariable("id") Long id) {
+        log.info("=== DELETE /users/{} appelé ===", id);
         userService.deleteUser(id);
     }
+
     @GetMapping
     public List<UserDto> selectUsers() {
-        System.out.println("=== GET /users appelé ===");
-        log.info("Récupération de tous les utilisateurs");
+        log.info("=== GET /users appelé ===");
         return userService.selectUsers();
     }
 
+    @GetMapping("/{id}")
+    public UserDto getUserById(@PathVariable("id") Long id) {
+        log.info("=== GET /users/{} appelé ===", id);
+        return userService.getUserById(id);
+    }
 }
